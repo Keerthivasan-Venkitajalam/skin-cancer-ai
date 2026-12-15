@@ -1,10 +1,21 @@
+<div align="center">
+
 # Skin Cancer Detection
 
-## Docker Image
-[![Gen AI Exchange skin cancer AI](https://hub.docker.com/r/conero007/skin-cancer-detection)](https://hub.docker.com/repository/docker/keerrrthiv/gen-ai-exchange-hackathon-skin-cancer-detection-tool/general)
+### A CNN that estimates whether a mole is malignant, served from a Flask app in Docker
+
+**A convolutional network trained from scratch on the HAM10000 dermatoscopy images, behind a Flask web app where you upload a photo and get a probability. Built for the Gen AI Exchange hackathon.**
+
+[![TensorFlow](https://img.shields.io/badge/TensorFlow-Keras-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)](#)
+[![Flask](https://img.shields.io/badge/Flask-web%20app-000000?style=for-the-badge&logo=flask&logoColor=white)](#)
+[![Docker](https://img.shields.io/badge/Docker-Hub%20image-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://hub.docker.com/r/keerrrthiv/gen-ai-exchange-hackathon-skin-cancer-detection-tool)
+[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-1F6FEB?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik00IDRoMTF2MmgtMTF6TTQgOWgxNnYyaC0xNnpNNCAxNGgxNnYyaC0xNnpNNCAxOWgxMXYyaC0xMXoiLz48L3N2Zz4=&logoColor=white)](https://deepwiki.com/Keerthivasan-Venkitajalam/skin-cancer-ai)
+
+[Project Summary](#project-summary) • [Development Process](#development-process) • [Model Creation](#model-creation) • [Website & Docker Image](#website--docker-image) • [References](#references)
+
+</div>
 
 ---
-
 ## Table of Contents
 * [Project Summary](#summary)
 * [Development Process](#process)
